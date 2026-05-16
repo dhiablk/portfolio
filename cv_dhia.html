@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhia Belkacem — Cloud & DevOps Engineer</title>
+<style>
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Arial', 'Helvetica Neue', Helvetica, sans-serif;
+  font-size: 10px;
+  color: #1a1a1a;
+  background: #e0e0e0;
+  line-height: 1.4;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.page {
+  width: 210mm;
+  height: 297mm;
+  margin: 20px auto;
+  background: #ffffff;
+  box-shadow: 0 0 30px rgba(0,0,0,0.2);
+  display: grid;
+  grid-template-rows: auto 1fr;
+  overflow: hidden;
+}
+
+/* ===== HEADER ===== */
+.header {
+  background: #1a1a2e;
+  padding: 24px 30px 20px 30px;
+  color: white;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 14px;
+}
+
+.name-block {}
+
+.h-name {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  letter-spacing: 0.5px;
+  line-height: 1;
+  margin-bottom: 5px;
+}
+
+.h-title {
+  font-size: 11px;
+  color: #a0b4d6;
+  font-weight: 400;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4px 20px;
+}
+
+.c-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 8.5px;
+  color: #c8d8f0;
+}
+
+.c-icon {
+  font-size: 10px;
+  width: 14px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.header-divider {
+  height: 1px;
+  background: rgba(255,255,255,0.12);
+  margin-bottom: 12px;
+}
+
+/* Tags Cloud */
+.skill-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.skill-tag {
+  background: rgba(255,255,255,0.1);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: #e0eaff;
+  font-size: 7.5px;
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 3px;
+  letter-spacing: 0.3px;
+}
+
+/* ===== BODY LAYOUT ===== */
+.body {
+  display: grid;
+  grid-template-columns: 64mm 1fr;
+  overflow: hidden;
+}
+
+/* ===== SIDEBAR ===== */
+.sidebar {
+  background: #f7f8fc;
+  border-right: 1px solid #e0e4ef;
+  padding: 18px 16px;
+  overflow: hidden;
+}
+
+.s-section {
+  margin-bottom: 15px;
+}
+
+.s-section:last-child {
+  margin-bottom: 0;
+}
+
+.s-title {
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #1a1a2e;
+  border-bottom: 2px solid #1a1a2e;
+  padding-bottom: 4px;
+  margin-bottom: 9px;
+}
+
+/* Formation */
+.edu-block {
+  background: #1a1a2e;
+  border-radius: 4px;
+  padding: 10px 12px;
+  color: white;
+}
+
+.edu-degree {
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 3px;
+  line-height: 1.3;
+}
+
+.edu-school {
+  font-size: 8.5px;
+  color: #a0b4d6;
+  margin-bottom: 2px;
+}
+
+.edu-detail {
+  font-size: 7.5px;
+  color: #6a8ab0;
+}
+
+/* Skills sidebar */
+.skill-group {
+  margin-bottom: 9px;
+}
+
+.skill-group:last-child {
+  margin-bottom: 0;
+}
+
+.sg-label {
+  font-size: 7.5px;
+  font-weight: 700;
+  color: #1a1a2e;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 4px;
+}
+
+.sg-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+.sg-item {
+  font-size: 8px;
+  color: #2c3e6b;
+  background: #e8ecf7;
+  border: 1px solid #c8d0e8;
+  padding: 2px 6px;
+  border-radius: 2px;
+  font-weight: 500;
+}
+
+/* Bar skill */
+.bar-item {
+  margin-bottom: 7px;
+}
+
+.bar-item:last-child {
+  margin-bottom: 0;
+}
+
+.bar-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 3px;
+}
+
+.bar-name {
+  font-size: 8.5px;
+  color: #2a2a3e;
+  font-weight: 500;
+}
+
+.bar-pct {
+  font-size: 7.5px;
+  color: #6a7090;
+}
+
+.bar-track {
+  height: 4px;
+  background: #dde2f0;
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  border-radius: 2px;
+  background: #1a1a2e;
+}
+
+/* Languages */
+.lang-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 7px;
+}
+
+.lang-item:last-child {
+  margin-bottom: 0;
+}
+
+.lang-left {}
+
+.lang-name {
+  font-size: 8.5px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.lang-level {
+  font-size: 7px;
+  color: #8090b0;
+}
+
+.lang-dots {
+  display: flex;
+  gap: 3px;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: 1.5px solid #1a1a2e;
+  background: transparent;
+}
+
+.dot.on {
+  background: #1a1a2e;
+}
+
+/* ===== MAIN ===== */
+.main {
+  padding: 18px 22px;
+  overflow: hidden;
+}
+
+.m-section {
+  margin-bottom: 14px;
+}
+
+.m-section:last-child {
+  margin-bottom: 0;
+}
+
+.m-title {
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #1a1a2e;
+  border-bottom: 2px solid #1a1a2e;
+  padding-bottom: 4px;
+  margin-bottom: 9px;
+}
+
+/* Profil */
+.profil-text {
+  font-size: 8.5px;
+  color: #3a3a5c;
+  line-height: 1.6;
+  border-left: 3px solid #1a1a2e;
+  padding-left: 9px;
+  background: #f7f8fc;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  padding-right: 8px;
+  border-radius: 0 3px 3px 0;
+}
+
+/* Project Card */
+.proj-card {
+  border: 1px solid #dde2f0;
+  border-radius: 4px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  position: relative;
+  background: #ffffff;
+}
+
+.proj-card:last-child {
+  margin-bottom: 0;
+}
+
+.proj-card::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: #1a1a2e;
+  border-radius: 4px 0 0 4px;
+}
+
+.proj-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 5px;
+}
+
+.proj-title {
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #1a1a2e;
+  line-height: 1.3;
+}
+
+.proj-badge {
+  font-size: 7px;
+  font-weight: 700;
+  background: #1a1a2e;
+  color: white;
+  padding: 2px 7px;
+  border-radius: 2px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-left: 8px;
+}
+
+.proj-sub {
+  font-size: 7.5px;
+  color: #8090b0;
+  font-style: italic;
+  margin-bottom: 4px;
+}
+
+.proj-bullets {
+  list-style: none;
+  padding: 0;
+}
+
+.proj-bullets li {
+  font-size: 8px;
+  color: #444466;
+  padding-left: 10px;
+  position: relative;
+  margin-bottom: 2px;
+  line-height: 1.4;
+}
+
+.proj-bullets li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: #1a1a2e;
+  font-size: 7px;
+  top: 1px;
+}
+
+.proj-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  margin-top: 5px;
+}
+
+.ptag {
+  font-size: 7px;
+  color: #5a6080;
+  background: #f0f2fa;
+  border: 1px solid #d0d6ee;
+  padding: 1px 5px;
+  border-radius: 2px;
+}
+
+/* Exp items */
+.exp-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.exp-item {
+  border: 1px solid #dde2f0;
+  border-radius: 3px;
+  padding: 7px 9px;
+  background: #f9fafd;
+  border-top: 2px solid #1a1a2e;
+}
+
+.exp-title {
+  font-size: 8.5px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-bottom: 2px;
+}
+
+.exp-desc {
+  font-size: 7.5px;
+  color: #606080;
+  line-height: 1.35;
+}
+
+/* ===== PRINT ===== */
+@media print {
+  body {
+    background: white;
+    margin: 0;
+  }
+  .page {
+    margin: 0;
+    box-shadow: none;
+    width: 210mm;
+    height: 297mm;
+  }
+  @page {
+    size: A4;
+    margin: 0;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- ===== HEADER ===== -->
+  <div class="header">
+    <div class="header-top">
+      <div class="name-block">
+        <div class="h-name">Dhia Belkacem</div>
+        <div class="h-title">Cloud &amp; DevOps Engineer</div>
+      </div>
+      <div class="contact-grid">
+        <div class="c-item">
+          <span class="c-icon">✉</span>
+          <span>dhiablk3@gmail.com</span>
+        </div>
+        <div class="c-item">
+          <span class="c-icon">☎</span>
+          <span>+216 28 109 463</span>
+        </div>
+        <div class="c-item">
+          <span class="c-icon">⊙</span>
+          <span>Monastir, Teboulba — Tunisie</span>
+        </div>
+        <div class="c-item">
+          <span class="c-icon">in</span>
+          <span>linkedin.com/in/dhia-belkacem-cloud-devops</span>
+        </div>
+      </div>
+    </div>
+    <div class="header-divider"></div>
+    <div class="skill-cloud">
+      <span class="skill-tag">AWS</span>
+      <span class="skill-tag">Docker</span>
+      <span class="skill-tag">Kubernetes</span>
+      <span class="skill-tag">Jenkins</span>
+      <span class="skill-tag">GitLab CI/CD</span>
+      <span class="skill-tag">OpenStack</span>
+      <span class="skill-tag">Linux</span>
+      <span class="skill-tag">Django</span>
+      <span class="skill-tag">Spring Boot</span>
+      <span class="skill-tag">PostgreSQL</span>
+      <span class="skill-tag">MongoDB</span>
+      <span class="skill-tag">Prometheus</span>
+      <span class="skill-tag">Grafana</span>
+      <span class="skill-tag">Git</span>
+    </div>
+  </div>
+
+  <!-- ===== BODY ===== -->
+  <div class="body">
+
+    <!-- ===== SIDEBAR ===== -->
+    <div class="sidebar">
+
+      <!-- Formation -->
+      <div class="s-section">
+        <div class="s-title">Formation</div>
+        <div class="edu-block">
+          <div class="edu-degree">Ingénieur<br>Cloud Computing</div>
+          <div class="edu-school">EPI Digital School</div>
+          <div class="edu-detail">Cycle Ingénieur · Tunisie</div>
+        </div>
+      </div>
+
+      <!-- Compétences -->
+      <div class="s-section">
+        <div class="s-title">Compétences</div>
+
+        <div class="skill-group">
+          <div class="sg-label">Cloud & Infra</div>
+          <div class="sg-items">
+            <span class="sg-item">AWS EC2</span>
+            <span class="sg-item">AWS S3</span>
+            <span class="sg-item">AWS RDS</span>
+            <span class="sg-item">OpenStack</span>
+            <span class="sg-item">IaaS</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="sg-label">DevOps & CI/CD</div>
+          <div class="sg-items">
+            <span class="sg-item">Docker</span>
+            <span class="sg-item">Kubernetes</span>
+            <span class="sg-item">Jenkins</span>
+            <span class="sg-item">GitLab CI</span>
+            <span class="sg-item">Maven</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="sg-label">Systèmes</div>
+          <div class="sg-items">
+            <span class="sg-item">Linux Ubuntu</span>
+            <span class="sg-item">CentOS</span>
+            <span class="sg-item">Apache</span>
+            <span class="sg-item">SSH</span>
+            <span class="sg-item">DNS</span>
+            <span class="sg-item">DHCP</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="sg-label">Développement</div>
+          <div class="sg-items">
+            <span class="sg-item">Django</span>
+            <span class="sg-item">Spring Boot</span>
+            <span class="sg-item">REST API</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="sg-label">Bases de données</div>
+          <div class="sg-items">
+            <span class="sg-item">PostgreSQL</span>
+            <span class="sg-item">MongoDB</span>
+            <span class="sg-item">Big Data</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="sg-label">Monitoring & Outils</div>
+          <div class="sg-items">
+            <span class="sg-item">Prometheus</span>
+            <span class="sg-item">Grafana</span>
+            <span class="sg-item">Git</span>
+            <span class="sg-item">Postman</span>
+            <span class="sg-item">Nextcloud</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Niveau -->
+      <div class="s-section">
+        <div class="s-title">Maîtrise</div>
+
+        <div class="bar-item">
+          <div class="bar-row">
+            <span class="bar-name">Docker</span>
+            <span class="bar-pct">90%</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" style="width:90%"></div>
+          </div>
+        </div>
+
+        <div class="bar-item">
+          <div class="bar-row">
+            <span class="bar-name">Linux Admin</span>
+            <span class="bar-pct">85%</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" style="width:85%"></div>
+          </div>
+        </div>
+
+        <div class="bar-item">
+          <div class="bar-row">
+            <span class="bar-name">AWS</span>
+            <span class="bar-pct">80%</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" style="width:80%"></div>
+          </div>
+        </div>
+
+        <div class="bar-item">
+          <div class="bar-row">
+            <span class="bar-name">Jenkins / GitLab CI</span>
+            <span class="bar-pct">80%</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" style="width:80%"></div>
+          </div>
+        </div>
+
+        <div class="bar-item">
+          <div class="bar-row">
+            <span class="bar-name">OpenStack</span>
+            <span class="bar-pct">75%</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" style="width:75%"></div>
+          </div>
+        </div>
+
+        <div class="bar-item">
+          <div class="bar-row">
+            <span class="bar-name">Kubernetes</span>
+            <span class="bar-pct">55%</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill" style="width:55%"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Langues -->
+      <div class="s-section">
+        <div class="s-title">Langues</div>
+
+        <div class="lang-item">
+          <div class="lang-left">
+            <div class="lang-name">Arabe</div>
+            <div class="lang-level">Langue maternelle</div>
+          </div>
+          <div class="lang-dots">
+            <div class="dot on"></div>
+            <div class="dot on"></div>
+            <div class="dot on"></div>
+            <div class="dot on"></div>
+            <div class="dot on"></div>
+          </div>
+        </div>
+
+        <div class="lang-item">
+          <div class="lang-left">
+            <div class="lang-name">Français</div>
+            <div class="lang-level">Professionnel — C1</div>
+          </div>
+          <div class="lang-dots">
+            <div class="dot on"></div>
+            <div class="dot on"></div>
+            <div class="dot on"></div>
+            <div class="dot on"></div>
+            <div class="dot"></div>
+          </div>
+        </div>
+
+        <div class="lang-item">
+          <div class="lang-left">
+            <div class="lang-name">Anglais</div>
+            <div class="lang-level">Professionnel — B2</div>
+          </div>
+          <div class="lang-dots">
+            <div class="dot on"></div>
+            <div class="dot on"></div>
+            <div class="dot on"></div>
+            <div class="dot on"></div>
+            <div class="dot"></div>
+          </div>
+        </div>
+
+        <div class="lang-item">
+          <div class="lang-left">
+            <div class="lang-name">Allemand</div>
+            <div class="lang-level">Débutant — A1</div>
+          </div>
+          <div class="lang-dots">
+            <div class="dot on"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+            <div class="dot"></div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- ===== MAIN ===== -->
+    <div class="main">
+
+      <!-- Profil -->
+      <div class="m-section">
+        <div class="m-title">Profil</div>
+        <div class="profil-text">
+          Ingénieur Cloud &amp; DevOps en formation à EPI Digital School, spécialisé dans le déploiement d'infrastructures cloud sur <strong>AWS</strong> et <strong>OpenStack</strong>, la conteneurisation avec <strong>Docker</strong> et l'automatisation de pipelines <strong>CI/CD</strong>. Expérimenté en administration Linux, monitoring applicatif et architecture microservices. Autonome, rigoureux et orienté solutions techniques concrètes.
+        </div>
+      </div>
+
+      <!-- Projets -->
+      <div class="m-section">
+        <div class="m-title">Projets</div>
+
+        <div class="proj-card">
+          <div class="proj-header">
+            <div class="proj-title">Tawsila24 — Plateforme de Covoiturage</div>
+            <span class="proj-badge">PFA · AWS</span>
+          </div>
+          <div class="proj-sub">Application web full-stack déployée sur infrastructure AWS</div>
+          <ul class="proj-bullets">
+            <li>Développement d'une plateforme de covoiturage avec <strong>Django</strong> (Python)</li>
+            <li>Conteneurisation complète de la stack (Django + PostgreSQL) avec <strong>Docker</strong></li>
+            <li>Déploiement scalable sur <strong>AWS EC2</strong>, <strong>RDS</strong> et <strong>S3</strong></li>
+            <li>Pipeline CI/CD automatisé avec <strong>Jenkins</strong> et <strong>GitLab CI</strong></li>
+            <li>Monitoring et observabilité end-to-end avec <strong>Prometheus &amp; Grafana</strong></li>
+          </ul>
+          <div class="proj-tags">
+            <span class="ptag">Django</span>
+            <span class="ptag">Docker</span>
+            <span class="ptag">AWS EC2</span>
+            <span class="ptag">AWS RDS</span>
+            <span class="ptag">AWS S3</span>
+            <span class="ptag">Jenkins</span>
+            <span class="ptag">GitLab CI</span>
+            <span class="ptag">Prometheus</span>
+            <span class="ptag">Grafana</span>
+            <span class="ptag">PostgreSQL</span>
+          </div>
+        </div>
+
+        <div class="proj-card">
+          <div class="proj-header">
+            <div class="proj-title">Infrastructure Cloud Privée — OpenStack &amp; Nextcloud</div>
+            <span class="proj-badge">IaaS · Private Cloud</span>
+          </div>
+          <div class="proj-sub">Déploiement d'une plateforme cloud IaaS complète en environnement privé</div>
+          <ul class="proj-bullets">
+            <li>Mise en place d'une infrastructure <strong>IaaS</strong> avec <strong>OpenStack (DevStack)</strong></li>
+            <li>Installation, configuration et administration complète de <strong>Nextcloud</strong></li>
+            <li>Gestion du stockage objet et des services cloud privés</li>
+            <li>Validation et tests de l'environnement en conditions réelles</li>
+          </ul>
+          <div class="proj-tags">
+            <span class="ptag">OpenStack</span>
+            <span class="ptag">DevStack</span>
+            <span class="ptag">Nextcloud</span>
+            <span class="ptag">IaaS</span>
+            <span class="ptag">Private Cloud</span>
+            <span class="ptag">Linux Admin</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Expériences Techniques -->
+      <div class="m-section">
+        <div class="m-title">Expériences Techniques</div>
+
+        <div class="exp-grid">
+
+          <div class="exp-item">
+            <div class="exp-title">DevSecOps · Jenkins CI/CD</div>
+            <div class="exp-desc">Création de pipelines Maven automatisés avec intégration de tests et déploiements sécurisés.</div>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-title">Spring Boot · API REST</div>
+            <div class="exp-desc">Développement d'APIs RESTful, tests et validation via Postman.</div>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-title">Administration Linux &amp; Réseaux</div>
+            <div class="exp-desc">Configuration DNS, DHCP, SSH, Apache — Ubuntu &amp; CentOS.</div>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-title">MongoDB · Big Data</div>
+            <div class="exp-desc">Manipulation de collections, requêtes avancées et traitement MapReduce.</div>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-title">Docker · Microservices</div>
+            <div class="exp-desc">Gestion d'images, Docker Compose et architecture microservices.</div>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-title">Virtualisation &amp; Cloud</div>
+            <div class="exp-desc">Virtualisation de serveurs, gestion de VMs, snapshots et réseaux virtuels.</div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+    <!-- end main -->
+
+  </div>
+  <!-- end body -->
+
+</div>
+<!-- end page -->
+
+</body>
+</html>
