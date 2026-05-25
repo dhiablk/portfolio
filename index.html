@@ -371,6 +371,7 @@ section { padding:90px 40px; position:relative; }
 .pt-green  { background:linear-gradient(90deg,var(--green),var(--cyan)); }
 .pt-purple { background:linear-gradient(90deg,var(--purple),var(--blue-l)); }
 .pt-red    { background:linear-gradient(90deg,var(--red),var(--purple)); }
+.pt-cyan   { background:linear-gradient(90deg,var(--cyan),var(--blue-l)); }
 
 .proj-body  { padding:24px; flex:1; display:flex; flex-direction:column; }
 
@@ -386,6 +387,7 @@ section { padding:90px 40px; position:relative; }
 .pb-green  { background:rgba(16,185,129,0.2); color:var(--green); }
 .pb-purple { background:rgba(139,92,246,0.2); color:var(--purple); }
 .pb-red    { background:rgba(239,68,68,0.2);  color:var(--red); }
+.pb-cyan   { background:rgba(6,182,212,0.2); color:var(--cyan); }
 
 .proj-title    { font-size:16px; font-weight:700; color:var(--text); margin-bottom:5px; line-height:1.3; }
 .proj-subtitle { font-size:11.5px; font-weight:600; margin-bottom:12px; }
@@ -424,6 +426,8 @@ section { padding:90px 40px; position:relative; }
 .pl-orange:hover   { background:#ea6c00; transform:translateY(-1px); }
 .pl-green    { background:var(--green); color:white; }
 .pl-green:hover    { background:#059669; transform:translateY(-1px); }
+.pl-cyan     { background:var(--cyan); color:white; }
+.pl-cyan:hover     { background:#0891b2; transform:translateY(-1px); }
 .pl-outline  { background:transparent; border:1px solid var(--border); color:var(--text2); }
 .pl-outline:hover  { background:var(--card-h); color:var(--text); }
 
@@ -871,7 +875,7 @@ footer {
   <div class="section-inner">
     <div class="section-label fu">Projects</div>
     <h2 class="section-title fu d1">Mes <span>projets</span></h2>
-    <p class="section-sub fu d2">E-commerce Django, API Spring Boot, infrastructure AWS — des projets concrets sur GitHub.</p>
+    <p class="section-sub fu d2">E-commerce Django, API Spring Boot, plateforme DevOps/Kubernetes, infrastructure AWS — des projets concrets sur GitHub.</p>
 
     <!-- Filter tabs -->
     <div class="filter-tabs fu d2">
@@ -883,50 +887,55 @@ footer {
 
     <div class="projects-grid">
 
-      <!-- ★★ FEATURED 0 — CLOUD NOTES ★★ -->
+      <!-- ★★ FEATURED 1 — DEVOPS CLOUD-NATIVE PLATFORM ★★ -->
       <div class="proj-card proj-featured fu d1" data-cat="cloud">
-        <div class="proj-top pt-purple"></div>
+        <div class="proj-top pt-cyan"></div>
         <div class="proj-body">
           <div class="proj-info">
             <div class="proj-meta">
-              <div class="proj-icon">☁</div>
-              <span class="proj-badge pb-purple">⭐ Flask · DevOps · CI/CD</span>
+              <div class="proj-icon">🚀</div>
+              <span class="proj-badge pb-cyan">⭐ Kubernetes · DevSecOps · GitHub</span>
             </div>
-            <div class="proj-title">CloudNotes</div>
-            <div class="proj-subtitle" style="color:var(--purple)">Application Flask avec chaîne DevOps complète</div>
+            <div class="proj-title">DevOps Cloud-Native Platform</div>
+            <div class="proj-subtitle" style="color:var(--cyan)">Pipeline CI/CD Kubernetes — Infrastructure Moderne</div>
 
-            <div class="live-box" style="background:rgba(139,92,246,0.07);border-color:rgba(139,92,246,0.2);">
+            <!-- Live stats -->
+            <div class="live-box" style="background:rgba(6,182,212,0.07);border-color:rgba(6,182,212,0.2);">
               <div class="lb-header">
-                <span class="lb-dot ld" id="cn-dot"></span>
-                <span class="lb-label" id="cn-label">Pipeline CI/CD prêt</span>
+                <span class="lb-dot ld" id="do-dot"></span>
+                <span class="lb-label" id="do-label">Connexion GitHub...</span>
               </div>
               <div class="lb-grid">
-                <div class="lb-item"><div class="lb-num" style="color:var(--purple)">Docker</div><div class="lb-name">Conteneurisation</div></div>
-                <div class="lb-item"><div class="lb-num" style="color:var(--purple)">GitLab</div><div class="lb-name">CI/CD</div></div>
-                <div class="lb-item"><div class="lb-num" style="color:var(--purple)">Jenkins</div><div class="lb-name">Automatisation</div></div>
-                <div class="lb-item"><div class="lb-num" style="color:var(--purple)">PostgreSQL</div><div class="lb-name">Persistant</div></div>
+                <div class="lb-item"><div class="lb-num" id="do-commits" style="color:var(--cyan)">—</div><div class="lb-name">Commits</div></div>
+                <div class="lb-item"><div class="lb-num" id="do-stars" style="color:var(--cyan)">—</div><div class="lb-name">Stars</div></div>
+                <div class="lb-item"><div class="lb-num" style="color:var(--cyan)">Kubernetes</div><div class="lb-name">Orchestration</div></div>
+                <div class="lb-item"><div class="lb-num" style="color:var(--cyan)">DevSecOps</div><div class="lb-name">Security</div></div>
               </div>
             </div>
 
-            <p class="proj-desc">Application web Flask avec une chaîne DevOps complète : Docker, Docker Compose, GitLab CI/CD, Jenkins, PostgreSQL et tests automatisés.</p>
+            <p class="proj-desc">Plateforme DevOps complète et moderne : API REST conteneurisée avec Docker, déployée sur Kubernetes avec pipeline CI/CD automatisé GitHub Actions, scan de sécurité Trivy intégré et monitoring Prometheus/Grafana end-to-end.</p>
             <ul class="proj-feats">
-              <li>Containerisation Docker</li>
-              <li>Pipeline CI/CD automatisé</li>
-              <li>Tests unitaires automatisés</li>
-              <li>Base de données persistante</li>
-              <li>Gestion Git avancée</li>
+              <li>Conteneurisation Docker multi-stage — image optimisée &lt; 200 Mo</li>
+              <li>Orchestration Kubernetes — Deployments, Services, ConfigMaps, Secrets, PVC, HPA, NetworkPolicies, RBAC (zero-trust)</li>
+              <li>Pipeline CI/CD GitHub Actions — tests automatisés, build, push GHCR</li>
+              <li>Sécurité DevSecOps — scan Trivy (CVE, misconfigurations, secrets) avec upload SARIF</li>
+              <li>Monitoring avancé — Prometheus + Grafana avec métriques custom</li>
+              <li>Documentation technique complète + scripts d'automatisation PowerShell</li>
             </ul>
             <div class="proj-tech">
-              <span class="p-tag">Flask</span><span class="p-tag">Docker</span>
-              <span class="p-tag">Docker Compose</span><span class="p-tag">GitLab CI</span>
-              <span class="p-tag">Jenkins</span><span class="p-tag">PostgreSQL</span>
-              <span class="p-tag">pytest</span><span class="p-tag">Git</span>
+              <span class="p-tag">Python</span><span class="p-tag">Flask</span>
+              <span class="p-tag">Docker</span><span class="p-tag">Kubernetes</span>
+              <span class="p-tag">GitHub Actions</span><span class="p-tag">Trivy</span>
+              <span class="p-tag">Prometheus</span><span class="p-tag">Grafana</span>
+              <span class="p-tag">PostgreSQL</span><span class="p-tag">Redis</span>
+              <span class="p-tag">PowerShell</span><span class="p-tag">CI/CD</span>
             </div>
             <div class="proj-links">
-              <a href="https://gitlab.com/dhiabb/exam-devops-cloudnotes" target="_blank" class="pl pl-purple">
+              <a href="https://github.com/dhiablk/devops-k8s-cicd" target="_blank" class="pl pl-cyan">
                 <svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
-                GitLab — CloudNotes
+                devops-k8s-cicd
               </a>
+              <a href="https://github.com/dhiablk/devops-k8s-cicd/actions" target="_blank" class="pl pl-outline">⚙ CI/CD Pipeline</a>
             </div>
           </div>
 
@@ -934,60 +943,71 @@ footer {
             <div class="mockup">
               <div class="mockup-bar">
                 <div class="m-dot md-r"></div><div class="m-dot md-y"></div><div class="m-dot md-g"></div>
-                <div class="mockup-url">☁ CloudNotes Pipeline</div>
+                <div class="mockup-url">🔒 dhiablk/devops-k8s-cicd · Kubernetes</div>
               </div>
               <div class="mockup-body">
-                <div class="mockup-nav-bar">🔄 CI/CD · Docker · PostgreSQL</div>
-                <div class="api-endpoint">
-                  <div style="display:flex;align-items:center;gap:10px;">
-                    <span class="api-method get" style="background:rgba(139,92,246,0.18);color:var(--purple);">📦 BUILD</span>
-                    <span class="api-path">Docker image</span>
-                  </div>
-                  <span class="api-status">Success</span>
+                <div class="mockup-api-bar">
+                  ⚙ DevOps Platform — Kubernetes Deployment
                 </div>
                 <div class="api-endpoint">
-                  <div style="display:flex;align-items:center;gap:10px;">
-                    <span class="api-method post" style="background:rgba(139,92,246,0.18);color:var(--purple);">🧪 TEST</span>
-                    <span class="api-path">pytest</span>
+                  <div style="display:flex;align-items:center">
+                    <span class="api-method get" style="background:var(--cyan)">K8S</span>
+                    <span class="api-path">Deployments + Services + ConfigMaps</span>
                   </div>
-                  <span class="api-status">Automatisés</span>
+                  <span class="api-status" style="color:var(--green)">✓ Running</span>
                 </div>
                 <div class="api-endpoint">
-                  <div style="display:flex;align-items:center;gap:10px;">
-                    <span class="api-method put" style="background:rgba(139,92,246,0.18);color:var(--purple);">🚀 DEPLOY</span>
-                    <span class="api-path">GitLab / Jenkins</span>
+                  <div style="display:flex;align-items:center">
+                    <span class="api-method post" style="background:var(--orange)">CI/CD</span>
+                    <span class="api-path">GitHub Actions Pipeline</span>
                   </div>
-                  <span class="api-status">Pipeline</span>
+                  <span class="api-status" style="color:var(--green)">✓ Automated</span>
+                </div>
+                <div class="api-endpoint">
+                  <div style="display:flex;align-items:center">
+                    <span class="api-method put" style="background:var(--red)">SECURITY</span>
+                    <span class="api-path">Trivy Scan + RBAC</span>
+                  </div>
+                  <span class="api-status" style="color:var(--green)">✓ Protected</span>
+                </div>
+                <div class="api-endpoint">
+                  <div style="display:flex;align-items:center">
+                    <span class="api-method del" style="background:var(--purple)">MONITOR</span>
+                    <span class="api-path">Prometheus + Grafana</span>
+                  </div>
+                  <span class="api-status" style="color:var(--green)">✓ Observed</span>
                 </div>
               </div>
             </div>
             <div class="feat-grid">
-              <div class="feat-item"><div class="feat-icon">🐳</div><div><div class="feat-title">Docker</div><div class="feat-desc">Conteneurisation d'application</div></div></div>
-              <div class="feat-item"><div class="feat-icon">🧩</div><div><div class="feat-title">Docker Compose</div><div class="feat-desc">Stack multi-services</div></div></div>
-              <div class="feat-item"><div class="feat-icon">🛠</div><div><div class="feat-title">CI/CD</div><div class="feat-desc">GitLab CI + Jenkins</div></div></div>
-              <div class="feat-item"><div class="feat-icon">🗄</div><div><div class="feat-title">PostgreSQL</div><div class="feat-desc">Base de données persistante</div></div></div>
+              <div class="feat-item"><div class="feat-icon">🐳</div><div><div class="feat-title">Docker</div><div class="feat-desc">Multi-stage optimisé</div></div></div>
+              <div class="feat-item"><div class="feat-icon">☸️</div><div><div class="feat-title">Kubernetes</div><div class="feat-desc">Orchestration complète</div></div></div>
+              <div class="feat-item"><div class="feat-icon">🔄</div><div><div class="feat-title">CI/CD</div><div class="feat-desc">GitHub Actions</div></div></div>
+              <div class="feat-item"><div class="feat-icon">🛡️</div><div><div class="feat-title">DevSecOps</div><div class="feat-desc">Trivy + RBAC</div></div></div>
             </div>
           </div>
         </div>
       </div>
 
       <!-- Tawsila24 -->
-      <div class="proj-card fu d3" data-cat="cloud">
+      <div class="proj-card fu d2" data-cat="cloud">
         <div class="proj-top pt-blue"></div>
         <div class="proj-body">
-          <div class="proj-meta"><div class="proj-icon">🚗</div><span class="proj-badge pb-blue">PFA · AWS</span></div>
+          <div class="proj-meta"><div class="proj-icon">🚗</div><span class="proj-badge pb-blue">PFA · AWS · Production</span></div>
           <div class="proj-title">Tawsila24</div>
           <div class="proj-subtitle" style="color:var(--blue-l)">Plateforme de Covoiturage</div>
-          <p class="proj-desc">Application Django déployée sur AWS avec CI/CD Jenkins et monitoring Prometheus/Grafana.</p>
+          <p class="proj-desc">Application Django complète déployée sur infrastructure AWS avec pipeline CI/CD Jenkins, monitoring Prometheus/Grafana et scalabilité cloud.</p>
           <ul class="proj-feats">
-            <li>Docker + AWS EC2, RDS, S3</li>
-            <li>Pipeline Jenkins + GitLab CI</li>
-            <li>Monitoring Prometheus & Grafana</li>
+            <li>Backend Django + PostgreSQL conteneurisé Docker</li>
+            <li>Déploiement scalable AWS EC2, RDS, S3</li>
+            <li>Pipeline Jenkins + GitLab CI — livraison continue</li>
+            <li>Monitoring Prometheus & Grafana — observabilité end-to-end</li>
           </ul>
           <div class="proj-tech">
             <span class="p-tag">Django</span><span class="p-tag">Docker</span>
-            <span class="p-tag">AWS</span><span class="p-tag">Jenkins</span>
-            <span class="p-tag">Prometheus</span>
+            <span class="p-tag">AWS EC2</span><span class="p-tag">AWS RDS</span>
+            <span class="p-tag">AWS S3</span><span class="p-tag">Jenkins</span>
+            <span class="p-tag">GitLab CI</span><span class="p-tag">Prometheus</span>
           </div>
           <div class="proj-links">
             <a href="#" class="pl pl-primary">🔗 Voir le projet</a>
@@ -997,21 +1017,22 @@ footer {
       </div>
 
       <!-- OpenStack -->
-      <div class="proj-card fu d4" data-cat="cloud">
+      <div class="proj-card fu d3" data-cat="cloud">
         <div class="proj-top pt-green"></div>
         <div class="proj-body">
           <div class="proj-meta"><div class="proj-icon">☁</div><span class="proj-badge pb-green">IaaS · Private Cloud</span></div>
           <div class="proj-title">Infrastructure Cloud Privée</div>
           <div class="proj-subtitle" style="color:var(--green)">OpenStack + Nextcloud</div>
-          <p class="proj-desc">Déploiement IaaS complet avec OpenStack DevStack et intégration Nextcloud.</p>
+          <p class="proj-desc">Déploiement IaaS complet avec OpenStack DevStack from scratch et intégration Nextcloud pour stockage & collaboration.</p>
           <ul class="proj-feats">
-            <li>OpenStack DevStack from scratch</li>
-            <li>Nextcloud — stockage & collaboration</li>
-            <li>Gestion réseaux virtuels & VMs</li>
+            <li>OpenStack DevStack — infrastructure IaaS from scratch</li>
+            <li>Nextcloud — stockage cloud et collaboration</li>
+            <li>Gestion complète VMs, réseaux virtuels, stockage objet</li>
           </ul>
           <div class="proj-tech">
-            <span class="p-tag">OpenStack</span><span class="p-tag">Nextcloud</span>
-            <span class="p-tag">IaaS</span><span class="p-tag">Linux</span>
+            <span class="p-tag">OpenStack</span><span class="p-tag">DevStack</span>
+            <span class="p-tag">Nextcloud</span><span class="p-tag">IaaS</span>
+            <span class="p-tag">Linux Admin</span>
           </div>
           <div class="proj-links">
             <a href="#" class="pl pl-green">🔗 Voir le projet</a>
@@ -1020,8 +1041,8 @@ footer {
         </div>
       </div>
 
-      <!-- ★★ FEATURED 1 — AUTO PART SHOP ★★ -->
-      <div class="proj-card proj-featured fu d1" data-cat="django">
+      <!-- ★★ FEATURED 2 — AUTO PART SHOP ★★ -->
+      <div class="proj-card proj-featured fu d4" data-cat="django">
         <div class="proj-top pt-orange"></div>
         <div class="proj-body">
           <div class="proj-info">
@@ -1098,8 +1119,8 @@ footer {
         </div>
       </div>
 
-      <!-- ★★ FEATURED 2 — SPRING BOOT ★★ -->
-      <div class="proj-card proj-featured fu d2" data-cat="java">
+      <!-- ★★ FEATURED 3 — SPRING BOOT ★★ -->
+      <div class="proj-card proj-featured fu d5" data-cat="java">
         <div class="proj-top pt-red"></div>
         <div class="proj-body">
           <div class="proj-info">
