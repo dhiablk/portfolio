@@ -1041,6 +1041,34 @@ footer {
         </div>
       </div>
 
+      <!-- Stage d'été — Plateforme DevOps CXUP -->
+      <div class="proj-card fu d3" data-cat="cloud">
+        <div class="proj-top pt-purple"></div>
+        <div class="proj-body">
+          <div class="proj-meta"><div class="proj-icon">🛠</div><span class="proj-badge pb-purple">⭐ Stage · CI/CD · DevSecOps</span></div>
+          <div class="proj-title">CXUP — Plateforme DevOps CI/CD</div>
+          <div class="proj-subtitle" style="color:var(--purple)">Stage d'été 2026 — Laboratoire 4 VMs · Pipeline complet</div>
+          <p class="proj-desc">Conception d'une plateforme CI/CD locale complète et reproductible pour l'application CXUP : builds verts, qualité, sécurité, déploiement automatisé, supervision et sauvegarde testée.</p>
+          <ul class="proj-feats">
+            <li>Laboratoire <strong>Vagrant/VirtualBox</strong> — 4 VMs provisionnées <strong>Ansible</strong> (Jenkins, SonarQube, Nexus, Docker Host)</li>
+            <li>Pipeline <strong>Jenkins</strong> 14 stages : tests, couverture JaCoCo, quality gate SonarQube, scan Trivy, publication Nexus, déploiement Docker &amp; health check</li>
+            <li><strong>Prometheus + Grafana</strong> — 4 cibles supervisées, datasource &amp; dashboards provisionnés</li>
+            <li>Sauvegarde quotidienne <strong>rclone → Supabase S3</strong> (rétention 14 j) — restauration validée</li>
+          </ul>
+          <div class="proj-tech">
+            <span class="p-tag">Vagrant</span><span class="p-tag">Ansible</span>
+            <span class="p-tag">Jenkins</span><span class="p-tag">SonarQube</span>
+            <span class="p-tag">Trivy</span><span class="p-tag">Nexus</span>
+            <span class="p-tag">Docker</span><span class="p-tag">Prometheus</span>
+            <span class="p-tag">Grafana</span><span class="p-tag">rclone</span>
+          </div>
+          <div class="proj-links">
+            <a href="#" class="pl pl-primary">🔗 Voir le projet</a>
+            <a href="#" class="pl pl-outline">📄 Rapport de stage</a>
+          </div>
+        </div>
+      </div>
+
       <!-- ★★ FEATURED 2 — AUTO PART SHOP ★★ -->
       <div class="proj-card proj-featured fu d4" data-cat="django">
         <div class="proj-top pt-orange"></div>
@@ -1235,6 +1263,25 @@ footer {
     <p class="section-sub fu d2">Projets concrets, technologies maîtrisées, livrables sur GitHub.</p>
 
     <div class="timeline fu d2">
+
+      <div class="tl-item">
+        <div class="tl-dot" style="background:var(--purple)"></div>
+        <div class="tl-hd">
+          <div>
+            <div class="tl-t">Stage d'été — Plateforme DevOps CI/CD « CXUP »</div>
+            <div class="tl-co">EPI Digital School · Rapport de stage</div>
+          </div>
+          <span class="tl-date">2026</span>
+        </div>
+        <p class="tl-desc">Laboratoire DevOps complet de 4 VMs : CI/CD, qualité, sécurité, supervision et sauvegarde pour l'application CXUP (NestJS + React).</p>
+        <ul class="tl-buls">
+          <li>Vagrant + Ansible — 4 VMs (Jenkins, SonarQube, Nexus, Docker Host)</li>
+          <li>Jenkins — pipeline 14 stages : tests, JaCoCo, quality gate SonarQube, Trivy, Nexus, health check</li>
+          <li>Prometheus &amp; Grafana — 4 cibles, provisioning datasource + dashboards</li>
+          <li>rclone → Supabase S3 — backup quotidien restauré avec succès</li>
+        </ul>
+        <div class="tl-tags"><span class="tl-tag">Vagrant</span><span class="tl-tag">Jenkins</span><span class="tl-tag">SonarQube</span><span class="tl-tag">Trivy</span><span class="tl-tag">Nexus</span><span class="tl-tag">Prometheus</span></div>
+      </div>
 
       <div class="tl-item">
         <div class="tl-dot" style="background:var(--orange)"></div>
