@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhia Belkacem — CV ATS</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 9.8px;
+    color: #000000;
+    background: #ffffff;
+    line-height: 1.35;
+  }
+  a { color: #000000; text-decoration: none; }
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    padding: 11mm 14mm;
+    background: #ffffff;
+  }
+
+  h1 {
+    font-size: 18px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 1px;
+  }
+  .title { font-size: 10.5px; margin-bottom: 5px; }
+  .contact { font-size: 9px; line-height: 1.5; margin-bottom: 6px; }
+  .contact span { margin-right: 12px; }
+
+  h2 {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    border-bottom: 1.5px solid #000;
+    padding-bottom: 1px;
+    margin: 9px 0 5px 0;
+  }
+
+  .entry { margin-bottom: 6px; }
+  .entry-hd {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 0;
+  }
+  .entry-title { font-size: 10px; font-weight: 700; }
+  .entry-date { font-size: 9px; white-space: nowrap; }
+  .entry-sub { font-size: 9px; font-style: italic; margin-bottom: 2px; }
+  ul { margin: 1px 0 0 14px; }
+  li { margin-bottom: 1px; font-size: 9.5px; }
+
+  .skill-row { margin-bottom: 2.5px; font-size: 9.5px; }
+  .skill-label { font-weight: 700; }
+
+  .profile { font-size: 9.5px; margin-bottom: 2px; }
+  .cloud-tag { font-weight: 700; }
+
+  @media print {
+    body { background: white; }
+    .page { margin: 0; padding: 10mm 12mm; }
+    @page { size: A4; margin: 0; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <h1>Dhia Belkacem</h1>
+  <div class="title">Cloud &amp; DevOps Engineer · Full-Stack Developer</div>
+  <div class="contact">
+    <span>dhiablk3@gmail.com</span>
+    <span>+216 28 109 463</span>
+    <span>Monastir, Teboulba — Tunisie</span>
+    <span>linkedin.com/in/dhia-belkacem-cloud-devops</span>
+  </div>
+  <div class="contact">
+    <span>github.com/dhiablk</span>
+    <span>dhia-belkacem.netlify.app</span>
+  </div>
+
+  <h2>Profil</h2>
+  <p class="profile">
+    Élève-ingénieur Cloud Computing &amp; DevOps à EPI Digital School, je recherche un stage de fin d'études (PFE) de 4 à 6 mois à partir de février 2027, en France ou en Suisse. Spécialisé dans le déploiement d'infrastructures cloud (AWS, OpenStack), la conteneurisation Docker/Kubernetes et l'automatisation de pipelines CI/CD. Développeur d'applications web avec Django et Spring Boot.
+  </p>
+
+  <h2>Projets Cloud &amp; DevOps</h2>
+
+  <div class="entry">
+    <div class="entry-hd">
+      <div class="entry-title cloud-tag">CXUP — Plateforme DevOps CI/CD (Stage d'été)</div>
+      <div class="entry-date">Jenkins · Ansible · SonarQube</div>
+    </div>
+    <ul>
+      <li>Plateforme CI/CD locale complète et reproductible pour l'application CXUP (NestJS + React)</li>
+      <li>Laboratoire Vagrant/VirtualBox — 4 VMs provisionnées Ansible (Jenkins, SonarQube, Nexus, Docker Host)</li>
+      <li>Pipeline Jenkins 14 stages : tests, couverture JaCoCo, quality gate SonarQube, scan Trivy, publication Nexus, déploiement Docker &amp; health check</li>
+      <li>Prometheus + Grafana — supervision 4 cibles, dashboards provisionnés</li>
+      <li>Sauvegarde quotidienne rclone → Supabase S3 (rétention 14 j) — restauration validée</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-hd">
+      <div class="entry-title cloud-tag">Tawsila24 — Plateforme de Covoiturage (PFE)</div>
+      <div class="entry-date">AWS · Docker · CI/CD</div>
+    </div>
+    <ul>
+      <li>Application web Django déployée sur infrastructure AWS — production</li>
+      <li>Backend Django + PostgreSQL conteneurisé avec Docker</li>
+      <li>Déploiement scalable sur AWS EC2, RDS et S3 — haute disponibilité</li>
+      <li>Pipeline CI/CD Jenkins + GitLab CI — livraison continue automatisée</li>
+      <li>Monitoring et observabilité avec Prometheus &amp; Grafana</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-hd">
+      <div class="entry-title cloud-tag">Plateforme DevOps Kubernetes — CI/CD</div>
+      <div class="entry-date">Kubernetes · GitHub Actions</div>
+    </div>
+    <ul>
+      <li>API REST Python/Flask, PostgreSQL, Redis</li>
+      <li>Image Docker multi-stage optimisée (&lt; 200 Mo)</li>
+      <li>Déploiement Kubernetes : Deployments, Services, ConfigMaps, Secrets, PVC, HPA, NetworkPolicies, RBAC</li>
+      <li>Pipeline GitHub Actions : tests, build, push GHCR, scan Trivy</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-hd">
+      <div class="entry-title cloud-tag">Infrastructure Cloud Privée — OpenStack &amp; Nextcloud</div>
+      <div class="entry-date">IaaS · Private Cloud</div>
+    </div>
+    <ul>
+      <li>Mise en place d'une infrastructure IaaS avec OpenStack (DevStack) from scratch</li>
+      <li>Installation, configuration et administration complète de Nextcloud</li>
+      <li>Gestion des VMs, réseaux virtuels, stockage objet et snapshots</li>
+    </ul>
+  </div>
+
+  <h2>Expérience professionnelle</h2>
+
+  <div class="entry">
+    <div class="entry-hd">
+      <div class="entry-title">Stagiaire Infrastructure &amp; Systèmes — Creo</div>
+      <div class="entry-date">Juin 2026 – Août 2026 (3 mois)</div>
+    </div>
+    <div class="entry-sub">Sousse, Tunisie</div>
+    <ul>
+      <li>Administration et maintenance d'infrastructures informatiques</li>
+      <li>Mise en place et supervision de clusters haute disponibilité</li>
+      <li>Support utilisateurs et résolution d'incidents système</li>
+    </ul>
+  </div>
+
+  <div class="entry">
+    <div class="entry-hd">
+      <div class="entry-title">Stagiaire Systèmes Informatiques — SOTUPAP</div>
+      <div class="entry-date">Juil – Sept 2022 (3 mois, temps partiel)</div>
+    </div>
+    <div class="entry-sub">Sahline, Gouvernorat Monastir, Tunisie</div>
+    <ul>
+      <li>Administration systèmes et support informatique quotidien</li>
+      <li>Maintenance préventive et corrective du parc machines</li>
+      <li>Assistance utilisateurs et gestion des incidents</li>
+    </ul>
+  </div>
+
+  <h2>Formation</h2>
+  <div class="entry">
+    <div class="entry-hd">
+      <div class="entry-title">Cycle Ingénieur — Cloud Computing &amp; DevOps</div>
+      <div class="entry-date">En cours (diplôme prévu 2027)</div>
+    </div>
+    <div class="entry-sub">EPI Digital School, Tunisie</div>
+  </div>
+
+  <h2>Autres projets</h2>
+  <div class="entry">
+    <div class="entry-hd">
+      <div class="entry-title">Spring Boot REST API — Architecture MVC + CI/CD Jenkins</div>
+      <div class="entry-date">Java · Maven · Jenkins</div>
+    </div>
+    <ul>
+      <li>API REST CRUD complète — architecture Spring MVC, JPA/Hibernate, MySQL</li>
+      <li>Tests unitaires JUnit &amp; Mockito — pipeline Jenkins Maven automatisé</li>
+    </ul>
+  </div>
+  <div class="entry">
+    <div class="entry-hd">
+      <div class="entry-title">Auto Part Shop — E-commerce Pièces Automobiles</div>
+      <div class="entry-date">Django · Python</div>
+    </div>
+    <ul>
+      <li>Application e-commerce complète : catalogue, panier, checkout, panel admin Django</li>
+    </ul>
+  </div>
+
+  <h2>Compétences techniques</h2>
+  <div class="skill-row"><span class="skill-label">Cloud &amp; Infrastructure :</span> AWS (EC2, RDS, S3), OpenStack, IaaS, Nextcloud</div>
+  <div class="skill-row"><span class="skill-label">Conteneurisation &amp; CI/CD :</span> Docker, Docker Compose, Kubernetes, Jenkins, GitLab CI, GitHub Actions, Maven</div>
+  <div class="skill-row"><span class="skill-label">Langages &amp; Frameworks :</span> Python (Django), Java (Spring Boot), HTML/CSS/JavaScript, Bash</div>
+  <div class="skill-row"><span class="skill-label">Bases de données :</span> PostgreSQL, MySQL, MongoDB, SQLite, Redis</div>
+  <div class="skill-row"><span class="skill-label">Monitoring &amp; Sécurité :</span> Prometheus, Grafana, SonarQube, Trivy, Nexus</div>
+  <div class="skill-row"><span class="skill-label">Systèmes :</span> Linux (Ubuntu, CentOS), Administration réseaux (DNS, DHCP, SSH, Apache)</div>
+
+  <h2>Langues</h2>
+  <p class="profile">
+    Arabe : langue maternelle · Français : C1 (professionnel) · Anglais : B2 (professionnel) · Allemand : A1 (débutant)
+  </p>
+
+</div>
+</body>
+</html>

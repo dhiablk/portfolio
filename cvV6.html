@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dhia Belkacem — CV</title>
+<style>
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 9.8px;
+  color: #111111;
+  background: #cccccc;
+  line-height: 1.5;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+a { color: #111111; text-decoration: none; }
+
+/* ── PAGE A4 ── */
+.page {
+  width: 210mm;
+  height: 297mm;
+  margin: 20px auto;
+  background: #ffffff;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.15);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ══════════════════════════════════════
+   HEADER
+══════════════════════════════════════ */
+.header {
+  padding: 26px 32px 18px 32px;
+  border-bottom: 2px solid #111111;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.h-name {
+  font-family: 'Georgia', serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: #111111;
+  letter-spacing: 1px;
+  line-height: 1;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+}
+
+.h-title {
+  font-family: 'Arial', sans-serif;
+  font-size: 10px;
+  color: #444444;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.h-contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  align-items: flex-end;
+}
+
+.hc-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Arial', sans-serif;
+  font-size: 8.5px;
+  color: #333333;
+}
+
+.hc-sep {
+  color: #999999;
+  font-size: 7px;
+}
+
+/* Divider line */
+.h-line {
+  height: 1px;
+  background: #cccccc;
+  margin-bottom: 10px;
+}
+
+/* Tagline */
+.h-tagline {
+  font-family: 'Georgia', serif;
+  font-size: 9px;
+  color: #555555;
+  font-style: italic;
+  text-align: center;
+  letter-spacing: 0.3px;
+}
+
+/* ══════════════════════════════════════
+   BODY
+══════════════════════════════════════ */
+.body {
+  display: grid;
+  grid-template-columns: 63mm 1fr;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* ══════════════════════════════════════
+   SIDEBAR
+══════════════════════════════════════ */
+.sidebar {
+  background: #f5f5f5;
+  border-right: 1px solid #dddddd;
+  padding: 16px 14px;
+  overflow: hidden;
+}
+
+.s-sec { margin-bottom: 14px; }
+.s-sec:last-child { margin-bottom: 0; }
+
+.s-title {
+  font-family: 'Arial', sans-serif;
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #111111;
+  border-bottom: 1.5px solid #111111;
+  padding-bottom: 4px;
+  margin-bottom: 9px;
+}
+
+/* Formation */
+.edu-box {
+  background: #111111;
+  padding: 10px 11px;
+  border-radius: 2px;
+}
+
+.edu-deg  { font-family:'Arial',sans-serif; font-size:9px; font-weight:700; color:#ffffff; margin-bottom:3px; line-height:1.3; }
+.edu-spec { font-family:'Arial',sans-serif; font-size:8px; color:#aaaaaa; margin-bottom:3px; }
+.edu-sch  { font-family:'Arial',sans-serif; font-size:8px; color:#cccccc; margin-bottom:2px; }
+.edu-loc  { font-family:'Arial',sans-serif; font-size:7.5px; color:#888888; }
+
+/* Skill groups */
+.sg { margin-bottom: 10px; }
+.sg:last-child { margin-bottom: 0; }
+
+.sg-lbl {
+  font-family: 'Arial', sans-serif;
+  font-size: 7px;
+  font-weight: 700;
+  color: #555555;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-bottom: 5px;
+}
+
+.sg-chips { display: flex; flex-wrap: wrap; gap: 3px; }
+
+.chip {
+  font-family: 'Arial', sans-serif;
+  font-size: 7.5px;
+  font-weight: 500;
+  padding: 2px 7px;
+  border-radius: 1px;
+  background: #ffffff;
+  color: #222222;
+  border: 1px solid #cccccc;
+}
+
+/* Skill bars */
+.bar { margin-bottom: 7px; }
+.bar:last-child { margin-bottom: 0; }
+
+.bar-top {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 3px;
+}
+
+.bar-name { font-family:'Arial',sans-serif; font-size:8px; color:#333333; font-weight:600; }
+.bar-pct  { font-family:'Arial',sans-serif; font-size:7.5px; color:#666666; }
+
+.bar-track {
+  height: 3px;
+  background: #e0e0e0;
+  border-radius: 1px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  height: 100%;
+  background: #333333;
+  border-radius: 1px;
+}
+
+/* Languages */
+.lang-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 7px;
+}
+.lang-row:last-child { margin-bottom: 0; }
+
+.lang-left {}
+.lang-name  { font-family:'Arial',sans-serif; font-size:8.5px; font-weight:700; color:#111111; }
+.lang-level { font-family:'Arial',sans-serif; font-size:7px; color:#888888; }
+
+.lang-dots { display: flex; gap: 3px; }
+.dot {
+  width: 7px; height: 7px;
+  border-radius: 50%;
+  border: 1.5px solid #333333;
+  background: transparent;
+}
+.dot.on { background: #333333; }
+
+/* Soft skills */
+.soft-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin-bottom: 5px;
+  font-family: 'Arial', sans-serif;
+  font-size: 8px;
+  color: #444444;
+  line-height: 1.4;
+}
+.soft-item:last-child { margin-bottom: 0; }
+
+.soft-sq {
+  width: 4px; height: 4px;
+  background: #555555;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+/* Links sidebar */
+.link-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  margin-bottom: 5px;
+  font-family: 'Arial', sans-serif;
+  font-size: 7.5px;
+  color: #444444;
+  line-height: 1.4;
+}
+.link-row:last-child { margin-bottom: 0; }
+.link-label { font-weight: 700; color: #222222; min-width: 22px; }
+
+/* ══════════════════════════════════════
+   MAIN
+══════════════════════════════════════ */
+.main {
+  padding: 16px 20px;
+  overflow: hidden;
+}
+
+.m-sec { margin-bottom: 13px; }
+.m-sec:last-child { margin-bottom: 0; }
+
+.m-title {
+  font-family: 'Arial', sans-serif;
+  font-size: 7.5px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #111111;
+  border-bottom: 1.5px solid #111111;
+  padding-bottom: 4px;
+  margin-bottom: 9px;
+}
+
+/* Profile */
+.profil {
+  font-family: 'Georgia', serif;
+  font-size: 8.8px;
+  color: #333333;
+  line-height: 1.7;
+  border-left: 3px solid #111111;
+  padding-left: 10px;
+  font-style: italic;
+}
+.profil strong { font-style: normal; color: #111111; }
+
+/* Project cards */
+.proj {
+  margin-bottom: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #e8e8e8;
+}
+.proj:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+
+.proj-hd {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 3px;
+}
+
+.proj-title {
+  font-family: 'Arial', sans-serif;
+  font-size: 9.5px;
+  font-weight: 700;
+  color: #111111;
+  line-height: 1.2;
+}
+
+.proj-badge {
+  font-family: 'Arial', sans-serif;
+  font-size: 7px;
+  font-weight: 700;
+  color: #555555;
+  background: #eeeeee;
+  padding: 2px 7px;
+  border-radius: 1px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-left: 6px;
+  border: 1px solid #cccccc;
+  letter-spacing: 0.3px;
+}
+
+.proj-sub {
+  font-family: 'Georgia', serif;
+  font-size: 8px;
+  color: #666666;
+  font-style: italic;
+  margin-bottom: 4px;
+}
+
+.proj-repo {
+  font-family: 'Arial', sans-serif;
+  font-size: 7.5px;
+  color: #777777;
+  margin-bottom: 4px;
+  letter-spacing: 0.2px;
+}
+
+.proj-buls { list-style: none; margin-bottom: 5px; }
+.proj-buls li {
+  font-family: 'Arial', sans-serif;
+  font-size: 8px;
+  color: #444444;
+  padding: 1px 0 1px 11px;
+  position: relative;
+  line-height: 1.45;
+}
+.proj-buls li::before {
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: #888888;
+  font-size: 7px;
+  top: 2px;
+}
+
+.proj-tags { display: flex; flex-wrap: wrap; gap: 2px; }
+.ptag {
+  font-family: 'Arial', sans-serif;
+  font-size: 7px;
+  font-weight: 600;
+  padding: 1px 5px;
+  border-radius: 1px;
+  background: #f5f5f5;
+  color: #555555;
+  border: 1px solid #dddddd;
+}
+
+/* Experience grid */
+.exp-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+
+.exp-item {
+  padding: 7px 9px;
+  background: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-left: 2.5px solid #333333;
+}
+
+.exp-title { font-family:'Arial',sans-serif; font-size:8.5px; font-weight:700; color:#111111; margin-bottom:2px; }
+.exp-desc  { font-family:'Arial',sans-serif; font-size:7.5px; color:#666666; line-height:1.35; }
+
+/* ── PRINT ── */
+@media print {
+  body { background: white; margin: 0; }
+  .page { margin: 0; box-shadow: none; width: 210mm; height: 297mm; }
+  @page { size: A4; margin: 0; }
+}
+
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- ════════ HEADER ════════ -->
+  <div class="header">
+    <div class="header-top">
+      <div>
+        <div class="h-name">Dhia Belkacem</div>
+        <div class="h-title">Cloud & DevOps Engineer &nbsp;·&nbsp; Full-Stack Developer</div>
+      </div>
+      <div class="h-contacts">
+        <div class="hc-row">
+          <span>✉</span>
+          <a href="mailto:dhiablk3@gmail.com">dhiablk3@gmail.com</a>
+        </div>
+        <div class="hc-row">
+          <span>☎</span>
+          <span>+216 28 109 463</span>
+        </div>
+        <div class="hc-row">
+          <span>📍</span>
+          <span>Monastir, Teboulba — Tunisie</span>
+        </div>
+        <div class="hc-row">
+          <span>in</span>
+          <a href="https://www.linkedin.com/in/dhia-belkacem-cloud-devops">
+            linkedin.com/in/dhia-belkacem-cloud-devops
+          </a>
+        </div>
+        <div class="hc-row">
+          <span>⌥</span>
+          <a href="https://github.com/dhiablk">github.com/dhiablk</a>
+        </div>
+        <div class="hc-row">
+          <span>🌐</span>
+          <a href="https://dhia-belkacem.netlify.app">dhia-belkacem.netlify.app</a>
+        </div>
+      </div>
+    </div>
+    <div class="h-line"></div>
+    <div class="h-tagline">
+      Ingénieur passionné par l'infrastructure cloud, l'automatisation CI/CD et le développement d'applications web robustes
+    </div>
+  </div>
+
+  <!-- ════════ BODY ════════ -->
+  <div class="body">
+
+    <!-- ════ SIDEBAR ════ -->
+    <div class="sidebar">
+
+      <!-- Formation -->
+      <div class="s-sec">
+        <div class="s-title">Formation</div>
+        <div class="edu-box">
+          <div class="edu-deg">Cycle Ingénieur</div>
+          <div class="edu-spec">Cloud Computing & DevOps</div>
+          <div class="edu-sch">EPI Digital School</div>
+          <div class="edu-loc">Tunisie · En cours</div>
+        </div>
+      </div>
+
+      <!-- Compétences techniques -->
+      <div class="s-sec">
+        <div class="s-title">Compétences</div>
+
+        <div class="sg">
+          <div class="sg-lbl">Cloud & Infrastructure</div>
+          <div class="sg-chips">
+            <span class="chip">AWS EC2</span>
+            <span class="chip">AWS S3</span>
+            <span class="chip">AWS RDS</span>
+            <span class="chip">OpenStack</span>
+            <span class="chip">IaaS</span>
+            <span class="chip">Nextcloud</span>
+          </div>
+        </div>
+
+        <div class="sg">
+          <div class="sg-lbl">Conteneurisation & CI/CD</div>
+          <div class="sg-chips">
+            <span class="chip">Docker</span>
+            <span class="chip">Docker Compose</span>
+            <span class="chip">Kubernetes</span>
+            <span class="chip">Jenkins</span>
+            <span class="chip">GitLab CI</span>
+            <span class="chip">Maven</span>
+          </div>
+        </div>
+
+        <div class="sg">
+          <div class="sg-lbl">Monitoring</div>
+          <div class="sg-chips">
+            <span class="chip">Prometheus</span>
+            <span class="chip">Grafana</span>
+          </div>
+        </div>
+
+        <div class="sg">
+          <div class="sg-lbl">Développement</div>
+          <div class="sg-chips">
+            <span class="chip">Django</span>
+            <span class="chip">Python</span>
+            <span class="chip">Spring Boot</span>
+            <span class="chip">Java</span>
+            <span class="chip">REST API</span>
+            <span class="chip">JUnit</span>
+          </div>
+        </div>
+
+        <div class="sg">
+          <div class="sg-lbl">Web Design</div>
+          <div class="sg-chips">
+            <span class="chip">HTML5</span>
+            <span class="chip">CSS3</span>
+            <span class="chip">JavaScript</span>
+            <span class="chip">Bootstrap</span>
+          </div>
+        </div>
+
+        <div class="sg">
+          <div class="sg-lbl">Bases de données</div>
+          <div class="sg-chips">
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">MongoDB</span>
+            <span class="chip">SQLite</span>
+          </div>
+        </div>
+
+        <div class="sg">
+          <div class="sg-lbl">Systèmes & Outils</div>
+          <div class="sg-chips">
+            <span class="chip">Linux Ubuntu</span>
+            <span class="chip">CentOS</span>
+            <span class="chip">Apache</span>
+            <span class="chip">SSH</span>
+            <span class="chip">DNS</span>
+            <span class="chip">DHCP</span>
+            <span class="chip">Git</span>
+            <span class="chip">Postman</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Niveau de maîtrise -->
+      <div class="s-sec">
+        <div class="s-title">Niveau</div>
+
+        <div class="bar">
+          <div class="bar-top"><span class="bar-name">Docker</span><span class="bar-pct">90%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:90%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-top"><span class="bar-name">Linux Administration</span><span class="bar-pct">85%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:85%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-top"><span class="bar-name">HTML / CSS / JS</span><span class="bar-pct">85%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:85%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-top"><span class="bar-name">Django / Python</span><span class="bar-pct">82%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:82%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-top"><span class="bar-name">Jenkins / GitLab CI</span><span class="bar-pct">80%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:80%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-top"><span class="bar-name">AWS</span><span class="bar-pct">80%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:80%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-top"><span class="bar-name">Spring Boot / Java</span><span class="bar-pct">72%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:72%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-top"><span class="bar-name">OpenStack</span><span class="bar-pct">75%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:75%"></div></div>
+        </div>
+        <div class="bar">
+          <div class="bar-top"><span class="bar-name">Kubernetes</span><span class="bar-pct">55%</span></div>
+          <div class="bar-track"><div class="bar-fill" style="width:55%"></div></div>
+        </div>
+      </div>
+
+      <!-- Langues -->
+      <div class="s-sec">
+        <div class="s-title">Langues</div>
+
+        <div class="lang-row">
+          <div class="lang-left">
+            <div class="lang-name">Arabe</div>
+            <div class="lang-level">Langue maternelle</div>
+          </div>
+          <div class="lang-dots">
+            <div class="dot on"></div><div class="dot on"></div>
+            <div class="dot on"></div><div class="dot on"></div><div class="dot on"></div>
+          </div>
+        </div>
+        <div class="lang-row">
+          <div class="lang-left">
+            <div class="lang-name">Français</div>
+            <div class="lang-level">Professionnel — C1</div>
+          </div>
+          <div class="lang-dots">
+            <div class="dot on"></div><div class="dot on"></div>
+            <div class="dot on"></div><div class="dot on"></div><div class="dot"></div>
+          </div>
+        </div>
+        <div class="lang-row">
+          <div class="lang-left">
+            <div class="lang-name">Anglais</div>
+            <div class="lang-level">Professionnel — B2</div>
+          </div>
+          <div class="lang-dots">
+            <div class="dot on"></div><div class="dot on"></div>
+            <div class="dot on"></div><div class="dot on"></div><div class="dot"></div>
+          </div>
+        </div>
+        <div class="lang-row">
+          <div class="lang-left">
+            <div class="lang-name">Allemand</div>
+            <div class="lang-level">Débutant — A1</div>
+          </div>
+          <div class="lang-dots">
+            <div class="dot on"></div><div class="dot"></div>
+            <div class="dot"></div><div class="dot"></div><div class="dot"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Soft skills -->
+      <div class="s-sec">
+        <div class="s-title">Qualités</div>
+        <div class="soft-item"><div class="soft-sq"></div>Autonomie et prise d'initiative</div>
+        <div class="soft-item"><div class="soft-sq"></div>Résolution de problèmes complexes</div>
+        <div class="soft-item"><div class="soft-sq"></div>Travail en équipe — méthode Agile</div>
+        <div class="soft-item"><div class="soft-sq"></div>Veille technologique constante</div>
+        <div class="soft-item"><div class="soft-sq"></div>Communication technique claire</div>
+      </div>
+
+      <!-- Liens -->
+      <div class="s-sec">
+        <div class="s-title">Liens</div>
+        <div class="link-row"><span class="link-label">Web</span><a href="https://dhia-belkacem.netlify.app">dhia-belkacem.netlify.app</a></div>
+        <div class="link-row"><span class="link-label">GH</span><a href="https://github.com/dhiablk">github.com/dhiablk</a></div>
+        <div class="link-row"><span class="link-label">in</span><a href="https://www.linkedin.com/in/dhia-belkacem-cloud-devops">linkedin.com/in/dhia-belkacem-cloud-devops</a></div>
+      </div>
+
+    </div>
+
+    <!-- ════ MAIN ════ -->
+    <div class="main">
+
+      <!-- Profil -->
+      <div class="m-sec">
+        <div class="m-title">Profil Professionnel</div>
+        <div class="profil">
+          Ingénieur <strong>Cloud & DevOps</strong> en formation à <strong>EPI Digital School</strong>,
+          spécialisé dans le déploiement d'infrastructures cloud (<strong>AWS, OpenStack</strong>),
+          la conteneurisation <strong>Docker</strong> et l'automatisation de pipelines
+          <strong>CI/CD</strong>. Développeur d'applications e-commerce avec
+          <strong>Django</strong>, d'APIs REST avec <strong>Spring Boot</strong>
+          et de sites web responsives en <strong>HTML/CSS/JS</strong>.
+          5 projets publiés sur <strong>GitHub</strong>.
+          Portfolio en ligne : <strong>dhia-belkacem.netlify.app</strong>
+        </div>
+      </div>
+
+      <!-- Stages professionnels -->
+      <div class="m-sec">
+        <div class="m-title">Stages Professionnels</div>
+
+        <div class="proj" style="margin-bottom:6px;padding-bottom:6px;">
+          <div class="proj-hd">
+            <div class="proj-title">Creo — Stagiaire Infrastructure & Systèmes</div>
+            <span class="proj-badge">Juin – Août 2026 · Sousse</span>
+          </div>
+          <div class="proj-sub">Cluster haute disponibilité · Infrastructure informatique · Administration systèmes · Support utilisateurs</div>
+        </div>
+
+        <div class="proj" style="margin-bottom:0;padding-bottom:0;border-bottom:none;">
+          <div class="proj-hd">
+            <div class="proj-title">SOTUPAP — Stagiaire Systèmes Informatiques</div>
+            <span class="proj-badge">Juil – Sept 2022 · Sahline</span>
+          </div>
+          <div class="proj-sub">Administration systèmes · Maintenance du parc informatique · Support utilisateurs · Temps partiel</div>
+        </div>
+      </div>
+
+      <!-- Projets -->
+      <div class="m-sec">
+        <div class="m-title">Projets Réalisés</div>
+
+        <!-- Café Sousse -->
+        <div class="proj">
+          <div class="proj-hd">
+            <div class="proj-title">Café Sousse — Site Vitrine Restaurant</div>
+            <span class="proj-badge">HTML · CSS · JS</span>
+          </div>
+          <div class="proj-sub">Site web vitrine complet pour un restaurant tunisien — Sousse</div>
+          <div class="proj-repo">github.com/dhiablk/restaurent-website-Cafe-Sousse &nbsp;·&nbsp; dhiablk.github.io/restaurent-website-Cafe-Sousse</div>
+          <ul class="proj-buls">
+            <li>Interface utilisateur moderne avec animations CSS3 et hero section percutante</li>
+            <li>Menu interactif — catégories de plats tunisiens avec prix et descriptions</li>
+            <li>Galerie photos responsive et section contact avec intégration Google Maps</li>
+            <li>Design 100% responsive — mobile, tablette et desktop optimisés</li>
+          </ul>
+          <div class="proj-tags">
+            <span class="ptag">HTML5</span><span class="ptag">CSS3</span>
+            <span class="ptag">JavaScript</span><span class="ptag">Bootstrap</span>
+            <span class="ptag">Responsive Design</span><span class="ptag">CSS Animations</span>
+          </div>
+        </div>
+
+        <!-- Auto Part Shop -->
+        <div class="proj">
+          <div class="proj-hd">
+            <div class="proj-title">Auto Part Shop — E-commerce Pièces Automobiles</div>
+            <span class="proj-badge">Django · Python</span>
+          </div>
+          <div class="proj-sub">Application e-commerce complète de vente de pièces auto</div>
+          <div class="proj-repo">github.com/dhiablk/auto_part_shop</div>
+          <ul class="proj-buls">
+            <li>Catalogue de pièces automobiles filtrable par marque, modèle et catégorie</li>
+            <li>Système de panier et checkout — gestion complète des commandes</li>
+            <li>Panel admin Django personnalisé — gestion stocks, produits, clients</li>
+            <li>Authentification utilisateurs — inscription, connexion, profil</li>
+          </ul>
+          <div class="proj-tags">
+            <span class="ptag">Django</span><span class="ptag">Python</span>
+            <span class="ptag">Django ORM</span><span class="ptag">SQLite</span>
+            <span class="ptag">Bootstrap</span><span class="ptag">Admin Django</span>
+          </div>
+        </div>
+
+        <!-- Spring Boot -->
+        <div class="proj">
+          <div class="proj-hd">
+            <div class="proj-title">Spring Boot REST API — Architecture MVC + CI/CD Jenkins</div>
+            <span class="proj-badge">Java · Maven · Jenkins</span>
+          </div>
+          <div class="proj-sub">API REST complète avec tests automatisés et pipeline CI/CD</div>
+          <div class="proj-repo">github.com/dhiablk/Springboot</div>
+          <ul class="proj-buls">
+            <li>API REST CRUD complète — architecture Spring MVC (Controllers, Services, Repositories)</li>
+            <li>JPA/Hibernate — mapping entités et relations avec base MySQL</li>
+            <li>Tests unitaires JUnit & Mockito — couverture complète</li>
+            <li>Pipeline Jenkins Maven automatisé — build, test, déploiement continu</li>
+          </ul>
+          <div class="proj-tags">
+            <span class="ptag">Spring Boot</span><span class="ptag">Java</span>
+            <span class="ptag">Maven</span><span class="ptag">JPA/Hibernate</span>
+            <span class="ptag">MySQL</span><span class="ptag">JUnit</span>
+            <span class="ptag">Jenkins</span><span class="ptag">REST API</span>
+          </div>
+        </div>
+
+        <!-- Tawsila24 -->
+        <div class="proj">
+          <div class="proj-hd">
+            <div class="proj-title">Tawsila24 — Plateforme de Covoiturage (PFA)</div>
+            <span class="proj-badge">AWS · Docker · CI/CD</span>
+          </div>
+          <div class="proj-sub">Application web Django déployée sur infrastructure AWS — Production</div>
+          <ul class="proj-buls">
+            <li>Backend Django + PostgreSQL conteneurisé avec Docker</li>
+            <li>Déploiement scalable sur AWS EC2, RDS et S3 — haute disponibilité</li>
+            <li>Pipeline CI/CD Jenkins + GitLab CI — livraison continue automatisée</li>
+            <li>Monitoring et observabilité avec Prometheus & Grafana</li>
+          </ul>
+          <div class="proj-tags">
+            <span class="ptag">Django</span><span class="ptag">Docker</span>
+            <span class="ptag">AWS EC2</span><span class="ptag">AWS RDS</span>
+            <span class="ptag">AWS S3</span><span class="ptag">Jenkins</span>
+            <span class="ptag">GitLab CI</span><span class="ptag">Prometheus</span>
+            <span class="ptag">Grafana</span><span class="ptag">PostgreSQL</span>
+          </div>
+        </div>
+
+        <!-- OpenStack -->
+        <div class="proj">
+          <div class="proj-hd">
+            <div class="proj-title">Infrastructure Cloud Privée — OpenStack & Nextcloud</div>
+            <span class="proj-badge">IaaS · Private Cloud</span>
+          </div>
+          <div class="proj-sub">Déploiement d'une infrastructure IaaS complète en environnement privé</div>
+          <ul class="proj-buls">
+            <li>Mise en place d'une infrastructure IaaS avec OpenStack (DevStack) from scratch</li>
+            <li>Installation, configuration et administration complète de Nextcloud</li>
+            <li>Gestion des VMs, réseaux virtuels, stockage objet et snapshots</li>
+          </ul>
+          <div class="proj-tags">
+            <span class="ptag">OpenStack</span><span class="ptag">DevStack</span>
+            <span class="ptag">Nextcloud</span><span class="ptag">IaaS</span>
+            <span class="ptag">Linux Admin</span><span class="ptag">Private Cloud</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Expériences techniques -->
+      <div class="m-sec">
+        <div class="m-title">Expériences Techniques</div>
+        <div class="exp-grid">
+          <div class="exp-item">
+            <div class="exp-title">DevSecOps · Jenkins Pipelines</div>
+            <div class="exp-desc">Pipelines Maven automatisés, intégration sécurité et tests CI/CD</div>
+          </div>
+          <div class="exp-item">
+            <div class="exp-title">Administration Linux & Réseaux</div>
+            <div class="exp-desc">DNS, DHCP, SSH, Apache — Ubuntu & CentOS</div>
+          </div>
+          <div class="exp-item">
+            <div class="exp-title">MongoDB · Big Data · MapReduce</div>
+            <div class="exp-desc">Collections, agrégation et traitement données massives</div>
+          </div>
+          <div class="exp-item">
+            <div class="exp-title">Docker · Architecture Microservices</div>
+            <div class="exp-desc">Images, Docker Compose, patterns microservices</div>
+          </div>
+          <div class="exp-item">
+            <div class="exp-title">REST API · Postman · Swagger</div>
+            <div class="exp-desc">Conception, test et documentation d'APIs REST complètes</div>
+          </div>
+          <div class="exp-item">
+            <div class="exp-title">Virtualisation & Cloud Privé</div>
+            <div class="exp-desc">VMs, snapshots, réseaux virtuels — OpenStack</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
